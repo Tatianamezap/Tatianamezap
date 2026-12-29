@@ -61,4 +61,4 @@ During my undergrad at Universidad EIA I participated in three research groups:
 
 ---
 
-*"I work to find simple solutions to complex problems."*
+                                         *I work to find simple solutions to complex problems.*

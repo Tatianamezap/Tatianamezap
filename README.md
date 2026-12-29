@@ -1,8 +1,8 @@
-# Hi, I'm Tatiana Meza 👋
+# Hi!, I'm Tatiana
 
 **Biomedical Engineer | Medical AI Enthusiast**
 
-I work at the intersection of medical imaging and artificial intelligence. Currently a Conversion Engineer at [Materialise](https://www.materialise.com/), where I process CT/CBCT medical images for 3D anatomical reconstruction and surgical planning — and contribute to an internal AI project building intelligent agents for technical documentation.
+I work at the intersection of medical imaging and artificial intelligence. Currently a Conversion Engineer at [Materialise](https://www.materialise.com/), where I process CT/CBCT medical images for 3D anatomical reconstruction and surgical planning.
 
 I'm pursuing advanced training in AI, Machine Learning, and Deep Learning to develop tools that help close healthcare gaps in Colombia and beyond.
 
@@ -13,6 +13,13 @@ I'm pursuing advanced training in AI, Machine Learning, and Deep Learning to dev
 - **Medical Image Processing** — CT/CBCT segmentation, 3D anatomical reconstruction, DICOM workflows
 - **AI for Healthcare** — Applying deep learning and computer vision to medical imaging problems
 - **Surgical Planning** — Supporting craniomaxillofacial reconstructive surgery with 3D models
+
+### 🚀 Projects
+
+| Project | Description | Status |
+|---------|-------------|--------|
+| Breast Cancer Detection | Classification model using deep learning on mammography images | 🔨 In progress |
+| Medical Image Segmentation | Automated segmentation of anatomical structures from CT/CBCT scans | 📋 Planning |
 
 ### 🎓 Education & Training
 

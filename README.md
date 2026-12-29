@@ -1,4 +1,4 @@
-<![CDATA[# Hi, I'm Tatiana Meza 👋
+# Hi, I'm Tatiana Meza 👋
 
 **Biomedical Engineer | Medical AI Enthusiast**
 
@@ -55,4 +55,3 @@ During my undergrad at Universidad EIA I participated in three research groups:
 ---
 
 *"I work to find simple solutions to complex problems."*
-]]>
